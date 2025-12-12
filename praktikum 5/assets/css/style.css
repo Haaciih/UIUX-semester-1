@@ -1,0 +1,65 @@
+/* Pengaturan dasar untuk 'mereset' margin/padding bawaan browser */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ini penting agar border tidak menambah ukuran elemen */
+}
+
+/* Memberi sedikit 'padding' di sekeliling halaman seperti di gambar */
+body {
+    padding: 20px;
+    background-color: #f0f0f0; /* Warna latar belakang abu-abu muda */
+}
+
+/* --- KOTAK-KOTAK UTAMA --- */
+
+/* Kotak Header (Hijau) */
+.header {
+    height: 100px;
+    background-color: #c8e6c9; /* Hijau muda */
+    border: 2px solid black;
+    margin-bottom: 20px; /* Jarak antara header dan konten di bawahnya */
+}
+
+/* Pembungkus untuk 2 kolom (Kiri & Kanan) */
+.container {
+    display: flex; /* KUNCI UTAMA: Membuat 'left-column' dan 'right-column' sejajar */
+    gap: 20px; /* Memberi jarak 20px antara kolom kiri dan kanan */
+}
+
+/* Kolom Kiri */
+.left-column {
+    flex: 1; /* Mengambil 1 bagian dari ruang yang tersedia */
+    display: flex;
+    flex-direction: column; /* Membuat kotak kuning di dalamnya tersusun ke bawah */
+    gap: 20px; /* Jarak antara 2 kotak kuning */
+}
+
+/* Kolom Kanan */
+.right-column {
+    flex: 3; /* Mengambil 3 bagian dari ruang (jadi lebih lebar dari kolom kiri) */
+    display: flex;
+    flex-direction: column; /* Membuat kotak oranye & biru tersusun ke bawah */
+    gap: 20px; /* Jarak antara kotak oranye dan biru */
+}
+
+/* --- STYLING UNTUK KOTAK-KOTAK DI DALAM KOLOM --- */
+
+/* Properti dasar untuk semua kotak (termasuk border) */
+.box {
+    border: 2px solid black;
+    height: 180px; /* Anda bisa sesuaikan tinggi ini */
+}
+
+/* Warna spesifik untuk tiap kotak */
+.yellow-box {
+    background-color: #fff9c4; /* Kuning muda */
+}
+
+.orange-box {
+    background-color: #ffab91; /* Oranye muda */
+}
+
+.blue-box {
+    background-color: #b3e5fc; /* Biru muda */
+}

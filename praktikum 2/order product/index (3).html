@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ROG STRIX 18</title>
+    <link rel="stylesheet" href="assest/css/style.css" />
+  </head>
+  <body style="background-color: black">
+    <div style="font-family: Verdana, Geneva, Tahoma, sans-serif">
+      <nav class="navbar">
+        <ul class="nav-list">
+          <li>
+            <a target="" href="https://www.asus.com/id/">Home</a>
+          </li>
+          <li><a href="#">Generate Link</a></li>
+          <li><a href="#">Transaction History</a></li>
+          <li><a href="#">Policy</a></li>
+          <li><a href="#">Logout</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div style="position: absolute; z-index: -999">
+      <img
+        style="opacity: 80%"
+        width="100%"
+        src="assest/Img/m-kv_1.webp"
+        alt=""
+      />
+    </div>
+    <form
+      action="process_payment.php"
+      class="payment-form"
+      method="POST"
+      enctype="multipart/form-data"
+    >
+      <div class="form-container">
+        <div class="image-upload-section">
+          <label for="productImage" class="upload-label"
+            >Upload Gambar Produk</label
+          >
+          <input
+            id="productImage"
+            class="input-image"
+            type="file"
+            name="product-image"
+          />
+        </div>
+
+        <div class="form-fields-section">
+          <div class="form-group">
+            <label for="name">Nama</label>
+            <input id="name" type="text" name="name" /> </div>
+
+          <div class="form-group">
+            <label for="description">Deskripsi</label>
+            <textarea id="description" name="description"></textarea> </div>
+
+          <div class="form-group">
+            <label for="accountNumber">Nomor Rekening</label>
+            <input id="accountNumber" type="text" name="accountNumber" /> </div>
+
+          <div class="form-group">
+            <label for="bank">Bank</label>
+            <select id="bank" name="bank"> <option value="HSBC">HSBC</option>
+              <option value="BCA">BCA</option>
+              <option value="BSI">BSI</option>
+              <option value="BJB">BJB</option>
+              <option value="BTC">BTC</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="accountHolder">Nama Pemilik Rekening</label>
+            <input id="accountHolder" type="text" name="accountHolder" /> </div>
+
+          <div class="form-group transaction-group">
+            <label for="transactionAmount">Jumlah Transaksi</label>
+            <div class="transaction-details">
+              <input
+                id="transactionAmount"
+                type="number"
+                name="transactionAmount" placeholder="Contoh: 100000"
+              />
+              <p class="hint">
+                Jika transaksi untuk 3 orang, Anda mungkin perlu mengalikan
+                jumlahnya.
+              </p>
+
+              <div class="checkbox-options">
+                <div class="checkbox-group">
+                  <input
+                    id="sendToMobilePhone"
+                    type="checkbox"
+                    name="sendToMobilePhone" />
+                  <label for="sendToMobilePhone"
+                    >Kirim konfirmasi ke Ponsel</label
+                  >
+                </div>
+                <div class="checkbox-group">
+                  <input
+                    id="sendToEmail"
+                    name="sendToEmail" type="checkbox"
+                  />
+                  <label for="sendToEmail">Kirim konfirmasi ke Email</label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="mobileNumber">Nomor Ponsel</label>
+            <input id="mobileNumber" type="text" name="mobileNumber" placeholder="+62..." /> </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" type="email" name="email" placeholder="anda@contoh.com" /> </div>
+
+          <button type="submit" class="submit-button">
+            Bayar Menggunakan Quick Link
+          </button>
+        </div>
+      </div>
+    </form>
+  </body>
+</html>

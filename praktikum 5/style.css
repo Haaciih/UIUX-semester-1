@@ -1,0 +1,74 @@
+/* Reset dasar agar margin & padding browser tidak mengganggu */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ini membuat 'border' tidak menambah ukuran kotak */
+}
+
+/* Kita buat <body> jadi flex container vertikal
+  dan set tingginya 100% dari layar (100vh)
+*/
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh; /* 100% tinggi viewport/layar */
+}
+
+/* 1. HEADER (Biru Tua) */
+.header {
+    height: 50px; /* Tinggi header */
+    background-color: #333; /* Warna gelap */
+    border: 2px solid black;
+}
+
+/* 2. CONTAINER UTAMA
+  - 'display: flex' akan membuat anaknya (sidebar & main-content) sejajar
+  - 'flex: 1' akan membuatnya mengisi sisa ruang vertikal di bawah header
+*/
+.container {
+    display: flex;
+    flex: 1; /* KUNCI 1: Mengisi sisa tinggi layar */
+}
+
+/* 3. SIDEBAR (Hijau) */
+.sidebar {
+    width: 25%; /* Lebar sidebar 25% */
+    background-color: #c8e6c9; /* Hijau muda */
+    border: 2px solid black;
+    /* Tidak perlu 'height', karena akan ikut tinggi '.container' */
+}
+
+/* 4. KONTEN UTAMA (Kolom Kanan)
+  - 'display: flex' dan 'flex-direction: column' 
+    akan membuat anaknya (oranye, biru, footer) tersusun ke bawah
+*/
+.main-content {
+    width: 75%; /* Lebar 75% */
+    display: flex;
+    flex-direction: column;
+}
+
+/* 5. KOTAK ORANYE */
+.orange {
+    height: 100px; /* Tinggi kotak oranye */
+    background-color: #ffab91; /* Oranye muda */
+    border: 2px solid black;
+}
+
+/* 6. KOTAK BIRU MUDA
+  - 'flex: 1' adalah KUNCI 2
+  - Ini akan membuat kotak biru mengisi sisa ruang vertikal 
+    di antara kotak oranye dan footer
+*/
+.blue {
+    flex: 1; /* KUNCI 2: Mengisi sisa ruang di kolom kanan */
+    background-color: #b3e5fc; /* Biru muda */
+    border: 2px solid black;
+}
+
+/* 7. FOOTER (Biru Tua) */
+.footer {
+    height: 50px; /* Tinggi footer */
+    background-color: #333; /* Warna gelap */
+    border: 2px solid black;
+}

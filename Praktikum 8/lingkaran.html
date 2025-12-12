@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menghitung Keliling dan Luas Lingkaran</title>
+</head>
+<body>
+    <h2>Menghitung Keliling dan Luas Lingkaran</h2>
+    <span id="phi"></span>
+    <br>
+    <span id="jari"></span>
+    <br>
+    <span id="luas"></span>
+    <br>
+    <span id="keliling"></span>
+
+    <script>
+        const phi = 3.14;
+        let r = 14;
+        let luas = phi * r * r;
+        let keliling = 2 * phi * r;
+
+        document.getElementById("phi").innerHTML = "Nilai phi = "+ phi + "cm";
+        document.getElementById("jari").innerHTML = "jari-jari lingkaran ="+ r + "cm";
+        document.getElementById("luas").innerHTML = "Luas lingkaran = "+ luas + "cm²";
+        document.getElementById("keliling").innerHTML = "Keliling lingkaran = "+ keliling + "cm";
+
+    </script>
+</body>
+</html>
